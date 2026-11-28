@@ -1,0 +1,40 @@
+{
+  "subscriptions": [
+    {
+      "id": 1,
+      "name": "Netflix",
+      "category": "Streaming",
+      "cost": 1500.0,
+      "cycle": "monthly",
+      "renewal_date": "2026-12-05",
+      "notes": "Premium plan"
+    },
+    {
+      "id": 2,
+      "name": "Google One",
+      "category": "Storage",
+      "cost": 450.0,
+      "cycle": "monthly",
+      "renewal_date": "2026-12-12",
+      "notes": "100 GB"
+    },
+    {
+      "id": 3,
+      "name": "Domain — example.pk",
+      "category": "Web",
+      "cost": 3500.0,
+      "cycle": "yearly",
+      "renewal_date": "2027-03-01",
+      "notes": ""
+    },
+    {
+      "id": 4,
+      "name": "Gym membership",
+      "category": "Fitness",
+      "cost": 5000.0,
+      "cycle": "monthly",
+      "renewal_date": "2026-12-01",
+      "notes": ""
+    }
+  ]
+}
